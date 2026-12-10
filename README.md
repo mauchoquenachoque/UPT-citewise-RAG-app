@@ -1,4 +1,4 @@
-# Citewise RAG
+# Citewise RAG UPT
 
 Aplicación web de **Retrieval-Augmented Generation (RAG)** orientada a respuestas verificables. Citewise recupera fragmentos relevantes de documentos, genera una respuesta fundamentada y muestra las fuentes utilizadas como citas. Está preparada para Firebase Hosting en el plan gratuito Spark.
 
