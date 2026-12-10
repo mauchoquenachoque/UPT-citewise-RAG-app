@@ -1,7 +1,0 @@
-Publish an article (each member team) in Medium, Dev.to or HashNode about creating Retrieval-Augmented Generation application with any language like python, net, node, golang, rust, etc.
-
-Public repository for app
-Deploy through automation.
-Publish in public cloud or public saas provider like aws, azure, gpc or hugging face
-
-Upload links in zip in this task
