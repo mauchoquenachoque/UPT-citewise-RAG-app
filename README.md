@@ -1,13 +1,29 @@
 # Citewise RAG
 
-A citation-first Retrieval-Augmented Generation web application that is ready to host on Firebase's free Spark plan. It works immediately with local semantic-style (cosine bag-of-words) retrieval and extractive answers; optionally, a user can add their own Gemini API key in the browser to generate a natural-language answer from the retrieved passages.
+Aplicación web de **Retrieval-Augmented Generation (RAG)** orientada a respuestas verificables. Citewise recupera fragmentos relevantes de documentos, genera una respuesta fundamentada y muestra las fuentes utilizadas como citas. Está preparada para Firebase Hosting en el plan gratuito Spark.
+
+## Enlaces del proyecto
+
+| Recurso | Enlace |
+| --- | --- |
+| Aplicación publicada | [rag-choquenaapp.web.app](https://rag-choquenaapp.web.app/) |
+| Repositorio público | [UPT-citewise-RAG-app](https://github.com/mauchoquenachoque/UPT-citewise-RAG-app) |
+| Artículo en Dev.to | [Implementación de una Aplicación RAG Transparente](https://dev.to/mauricio_arianchoqueac/building-a-transparent-rag-app-on-firebase-hosting-248j) |
+| Video explicativo | [YouTube](https://youtu.be/MsAXZjHOmxU) |
+
+## Flujo RAG
+
+1. El usuario carga documentos de texto en la base de conocimiento.
+2. La aplicación divide el contenido en pasajes y recupera los tres más relevantes para una pregunta.
+3. Se muestra una respuesta fundamentada con citas de las fuentes recuperadas.
+4. De forma opcional, Gemini genera una respuesta en lenguaje natural limitada al contexto recuperado.
 
 ## Features
 
-- Upload `.txt` knowledge sources; data stays in the browser's local storage.
-- Retrieves the three best matching passages, then displays a grounded answer and citations.
-- Optional Gemini generation that is explicitly limited to retrieved context.
-- No backend, database, paid Firebase service, or secret required for the default experience.
+- Carga de fuentes `.txt`; los datos permanecen en el almacenamiento local del navegador.
+- Recuperación de los tres pasajes con mayor coincidencia y visualización de citas.
+- Generación opcional con Gemini, limitada explícitamente al contexto recuperado.
+- Funcionamiento base sin backend, base de datos ni servicio Firebase de pago.
 
 ## Run locally
 
