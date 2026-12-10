@@ -8,7 +8,7 @@ Aplicación web de **Retrieval-Augmented Generation (RAG)** orientada a respuest
 | --- | --- |
 | Aplicación publicada | [rag-choquenaapp.web.app](https://rag-choquenaapp.web.app/) |
 | Repositorio público | [UPT-citewise-RAG-app](https://github.com/mauchoquenachoque/UPT-citewise-RAG-app) |
-| Artículo en Dev.to | [Implementación de una Aplicación RAG Transparente](https://dev.to/mauricio_arianchoqueac/building-a-transparent-rag-app-on-firebase-hosting-248j) |
+| Artículo en Dev.to | [Implementación de una Aplicación RAG Transparente](https://dev.to/mauricio_arianchoqueac/implementacion-de-una-aplicacion-rag-transparente-con-gemini-y-firebase-hosting-g4a) |
 | Video explicativo | [YouTube](https://youtu.be/MsAXZjHOmxU) |
 
 ## Flujo RAG
