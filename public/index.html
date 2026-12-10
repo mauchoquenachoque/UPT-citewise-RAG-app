@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A transparent, citation-first retrieval augmented generation demo." />
+    <title>Citewise · RAG workspace</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <a class="brand" href="/">citewise<span>·</span></a>
+        <div class="status"><i></i> Local retrieval ready</div>
+      </header>
+      <section class="hero">
+        <p class="eyebrow">RETRIEVAL-AUGMENTED GENERATION</p>
+        <h1>Answers that show<br />their <em>work.</em></h1>
+        <p class="intro">Drop in knowledge, ask a question, and receive a grounded response with the source passages used to compose it.</p>
+      </section>
+      <section class="workspace" aria-label="RAG workspace">
+        <aside class="sources panel">
+          <div class="panel-title"><span>Knowledge base</span><b id="source-count">3 sources</b></div>
+          <div id="source-list" class="source-list"></div>
+          <label class="upload" for="file-input">+ Add .txt file<input id="file-input" type="file" accept=".txt,text/plain" /></label>
+          <button id="clear-sources" class="text-button">Clear custom sources</button>
+        </aside>
+        <section class="chat panel">
+          <div class="panel-title"><span>Ask your knowledge base</span><button id="settings" class="text-button">Model settings</button></div>
+          <div id="answer" class="answer empty">
+            <div class="spark">✦</div>
+            <p>Your cited answer will appear here.</p>
+          </div>
+          <form id="question-form">
+            <label for="question">Question</label>
+            <div class="prompt-row"><input id="question" required placeholder="What would you like to know?" autocomplete="off" /><button type="submit">Ask <span>↗</span></button></div>
+          </form>
+        </section>
+      </section>
+      <section class="how"><span>HOW IT WORKS</span><p>1. Chunk &amp; retrieve &nbsp; <b>→</b> &nbsp; 2. Ground the answer &nbsp; <b>→</b> &nbsp; 3. Cite evidence</p></section>
+    </main>
+    <dialog id="settings-dialog"><form method="dialog"><button class="close" aria-label="Close">×</button><p class="eyebrow">OPTIONAL GENERATION</p><h2>Connect Gemini</h2><p>Without a key, Citewise uses an extractive, cited answer. A browser key is suitable only for a personal demo.</p><label>Gemini API key<input id="api-key" type="password" placeholder="AIza..." /></label><label>Model<input id="model" value="gemini-2.0-flash" /></label><menu><button value="cancel" class="secondary">Cancel</button><button id="save-settings" value="default">Save</button></menu></form></dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

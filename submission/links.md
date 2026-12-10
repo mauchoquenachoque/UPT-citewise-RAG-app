@@ -1,0 +1,12 @@
+# Submission links
+
+Complete these after publishing; keeping the placeholders makes the handoff auditable.
+
+| Deliverable | Link |
+| --- | --- |
+| Public GitHub repository | `https://github.com/<your-user>/citewise-rag` |
+| Live Firebase Hosting app | `https://<firebase-project-id>.web.app` |
+| Medium / Dev.to / Hashnode article | `https://<publisher>/<your-rag-article>` |
+| ZIP to upload to the task | `citewise-rag-submission.zip` |
+
+The ZIP should include this file, `README.md`, `ARTICLE.md`, and the source code. Update the three published URLs before upload.

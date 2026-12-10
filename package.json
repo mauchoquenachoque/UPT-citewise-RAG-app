@@ -1,0 +1,15 @@
+{
+  "name": "citewise-rag",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Firebase-ready, citation-first RAG demo",
+  "scripts": {
+    "dev": "npx serve public -l 5000",
+    "test": "node --test tests/**/*.test.mjs",
+    "deploy": "firebase deploy --only hosting"
+  },
+  "devDependencies": {
+    "firebase-tools": "^14.0.0",
+    "serve": "^14.2.4"
+  }
+}
