@@ -1,3 +1,0 @@
-﻿Publicación y automatización
-
-Firebase Hosting + GitHub Actions

@@ -1,3 +1,0 @@
-﻿Citewise
-
-Una aplicación RAG con respuestas verificables
