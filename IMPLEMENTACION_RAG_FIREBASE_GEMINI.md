@@ -1,4 +1,4 @@
-# Citewise: respuestas con IA que muestran sus fuentes
+# Implementación de una Aplicación RAG con Firebase Hosting y Gemini
 
 La inteligencia artificial generativa puede redactar respuestas rápidas, pero una respuesta útil no siempre es una respuesta verificable. Cuando trabajamos con apuntes, reglamentos, manuales o documentos institucionales, necesitamos saber de dónde proviene cada afirmación. Esa necesidad motivó la creación de **Citewise**, una aplicación web basada en Retrieval-Augmented Generation (RAG).
 
