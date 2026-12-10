@@ -5,7 +5,7 @@ Complete these after publishing; keeping the placeholders makes the handoff audi
 | Deliverable | Link |
 | --- | --- |
 | Public GitHub repository | `https://github.com/<your-user>/citewise-rag` |
-| Live Firebase Hosting app | `https://<firebase-project-id>.web.app` |
+| Live Firebase Hosting app | `https://rag-choquenaapp.web.app` (available after first deployment) |
 | Medium / Dev.to / Hashnode article | `https://<publisher>/<your-rag-article>` |
 | ZIP to upload to the task | `citewise-rag-submission.zip` |
 

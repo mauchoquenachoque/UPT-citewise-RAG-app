@@ -20,12 +20,12 @@ npm test
 ## Deploy to Firebase Hosting (free)
 
 1. Create a Firebase project at [Firebase Console](https://console.firebase.google.com/) and keep it on the Spark plan.
-2. Replace `REPLACE_WITH_YOUR_FIREBASE_PROJECT_ID` in `.firebaserc` and `.github/workflows/firebase-hosting.yml`.
+2. This project is already configured for Firebase project ID `rag-choquenaapp`. If you deploy to another Firebase project, update `.firebaserc` and `.github/workflows/firebase-hosting.yml`.
 3. Install the CLI and authenticate: `npx firebase-tools login`.
 4. Test deployment locally: `npx firebase-tools deploy --only hosting`.
-5. For automated GitHub deployment, create a Firebase service account JSON key, save its complete JSON as the GitHub Actions secret named `FIREBASE_SERVICE_ACCOUNT_<YOUR_PROJECT_ID>`, and push this project to a **public GitHub repository**. Every push to `main` deploys the live site.
+5. For automated GitHub deployment, create a Firebase service account JSON key, save its complete JSON as the GitHub Actions secret named `FIREBASE_SERVICE_ACCOUNT_RAG_CHOQUENAAPP`, and push this project to a **public GitHub repository**. Every push to `main` deploys the live site.
 
-Firebase will report the public URL in the deploy output, usually `https://<project-id>.web.app`.
+Firebase will report the public URL in the deploy output, expected as `https://rag-choquenaapp.web.app`.
 
 ## Security note
 
