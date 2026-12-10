@@ -1,0 +1,3 @@
+﻿¿Qué hace RAG?
+
+Recupera evidencia antes de responder

@@ -1,0 +1,8 @@
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-00.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-01.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-02.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-03.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-04.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-05.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-06.mp4'
+file 'C:/Users/kira1/Desktop/Nueva carpeta/video/output/segment-07.mp4'
